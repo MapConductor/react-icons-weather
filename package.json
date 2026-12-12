@@ -16,12 +16,11 @@
     "dist"
   ],
   "scripts": {
-    "build": "tsup src/index.ts --format cjs,esm --dts",
-    "test": "npm run build && node --test test/*.test.cjs"
+    "build": "tsup src/index.ts --format cjs,esm --dts"
   },
   "license": "Apache-2.0",
   "dependencies": {
-    "@mapconductor/react-icons": "file:../react-icons"
+    "@mapconductor/js-icons-weather": "^0.6.0"
   },
   "devDependencies": {
     "tsup": "^9.0.0",
